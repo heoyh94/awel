@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>계정·데이터 삭제 안내 — Awel</title>
+<style>
+:root { --bg: #fffaf2; --ink: #2a2420; --soft: #6b625b; --line: #e7dccd; --accent: #a86a12; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b1815; --ink: #f1ebe3; --soft: #b3a99e; --line: #3a342e; --accent: #f2b45a; --card: #24201c; } }
+* { box-sizing: border-box; } html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.75 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", "Malgun Gothic", sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+main { max-width: 760px; margin: 0 auto; padding: 28px 20px 80px; }
+h1 { font-size: 1.6rem; line-height: 1.35; margin: 0 0 8px; }
+h2 { font-size: 1.25rem; margin: 44px 0 12px; padding-top: 20px; border-top: 1px solid var(--line); }
+h3 { font-size: 1.05rem; margin: 28px 0 8px; }
+a { color: var(--accent); } hr { border: 0; border-top: 1px solid var(--line); margin: 32px 0; }
+ul, ol { padding-left: 1.4em; } li + li { margin-top: 4px; }
+blockquote { margin: 16px 0; padding: 12px 16px; background: var(--card); border-left: 3px solid var(--accent); border-radius: 6px; color: var(--soft); }
+.table { overflow-x: auto; margin: 16px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--card); }
+table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .95rem; } th, td { padding: 10px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+code { font-size: .92em; background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; }
+.lang { text-align: right; font-size: .9rem; margin: 0 0 12px; }
+.foot { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--soft); font-size: .92rem; }
+.foot p { margin: 6px 0; }
+.sub { color: var(--soft); margin: 0 0 8px; }
+.docs { list-style: none; padding-left: 0; }
+.docs li { margin: 0; } .docs li + li { margin-top: 8px; }
+.docs a { display: block; padding: 12px 16px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<h1>계정·데이터 삭제 안내 — Awel</h1>
+<h2>한국어</h2>
+<p><strong>Awel</strong>({developerName})은 회원 가입이 없습니다. 이름·이메일·전화번호를 받지 않고, 익명 기기 ID 하나로 씁니다. 그래서 &quot;계정 삭제&quot;는 <strong>이 기기 ID와 이어진 데이터를 모두 지우는 것</strong>입니다. 삭제는 무료입니다.</p>
+<h3>지우는 방법</h3>
+<ol><li><strong>앱 안에서</strong>: 설정 → <strong>{deleteMyDataButton}</strong>(버튼 이름 자리, 앱 구현 후 확정)을 누르세요. 확인하면 바로 지워집니다.</li><li><strong>메일로 요청</strong>: 앱을 지웠거나 쓸 수 없다면 awel.support@gmail.com로 보내 주세요. 앱 설정 화면에 보이는 <strong>{deviceCodeLabel}</strong>(기기 확인 값, 앱 구현 후 확정)와 쓰던 언어를 적어 주시면 본인 기기임을 확인하고 지웁니다. 처리 기간: 30일 이내.</li></ol>
+<p>앱만 지우면 서버 데이터는 남습니다. 위 방법으로 꼭 요청해 주세요.</p>
+<h3>지워지는 것과 남는 것</h3>
+<div class="table"><table><thead><tr><th>데이터</th><th>삭제 시</th></tr></thead><tbody><tr><td>내가 쓴 한 줄 원문·번역</td><td>바로 지움</td></tr><tr><td>받은 편지 서랍, 도장, 즐겨찾기</td><td>바로 지움</td></tr><tr><td>고민 카드·고민 한 줄(암호문)</td><td>바로 지움</td></tr><tr><td>안 보내기 목록, 신고·제재 기록, 이의 제기 글, 받는 시간 변경 기록</td><td>기기 삭제 때 함께 지움. 영구 제재 기록도 함께 지움</td></tr><tr><td>기기 ID·언어·나라·시간대</td><td>함께 지움</td></tr></tbody></table></div>
+<ul><li>내가 보낸 편지는 이미 받은 사람의 서랍에서도 함께 사라집니다.</li><li>받은 사람 서랍의 배달 기록은 지우지 않아도 배달 뒤 1년이 지나면 정리됩니다(초안).</li><li>신고 기록은 지우지 않아도 처리 뒤 1년(초안)이 지나면 정리되고, 보내지 못한 한 줄 기록(거절·위기)은 90일(초안) 뒤 정리됩니다. 즐겨찾기한 엽서는 즐겨찾기를 풀 때까지, 신고한 엽서는 신고 기록 기간만큼 남습니다.</li><li>법에 따라 따로 남겨야 하는 기록은 현재 없습니다(<strong>확인 필요</strong>).</li><li>지운 데이터는 되돌릴 수 없습니다.</li></ul>
+<h2>English</h2>
+<p><strong>Awel</strong> ({developerName}) has no sign-up. We do not collect your name, email, or phone number; the app runs on one anonymous device ID. So &quot;deleting your account&quot; means <strong>deleting everything tied to that device ID</strong>. Deletion is free.</p>
+<h3>How to delete</h3>
+<ol><li><strong>In the app</strong>: Settings → <strong>{deleteMyDataButton}</strong> (button name TBD after the app is built). Confirm and your data is deleted right away.</li><li><strong>By email</strong>: if you removed the app or cannot open it, write to awel.support@gmail.com with the <strong>{deviceCodeLabel}</strong> shown in the app's settings (TBD) and the language you used. We verify the device and delete within 30 days.</li></ol>
+<p>Uninstalling the app alone does not remove server data. Please use one of the methods above.</p>
+<h3>What is deleted, what stays</h3>
+<div class="table"><table><thead><tr><th>Data</th><th>On deletion</th></tr></thead><tbody><tr><td>Lines you wrote and their translations</td><td>Deleted immediately</td></tr><tr><td>Letters you received, stamps, favorites</td><td>Deleted immediately</td></tr><tr><td>Worry cards and your worry line (encrypted)</td><td>Deleted immediately</td></tr><tr><td>Block list, reports and sanctions, appeal text, delivery-time change log</td><td>Deleted with the device, including permanent-sanction records</td></tr><tr><td>Device ID, language, country, time zone</td><td>Deleted with it</td></tr></tbody></table></div>
+<ul><li>Letters you sent also disappear from recipients' drawers.</li><li>Delivery records in a recipient's drawer are cleaned up one year after delivery even if nobody deletes them (draft).</li><li>Report records expire on their own (handled reports 1 year, draft), and records of lines that weren't sent (rejected or crisis) after 90 days (draft). Favorited postcards stay until you remove the favorite; reported postcards stay as long as the report record.</li><li>We currently keep no records that the law requires us to retain (<strong>to be confirmed</strong>).</li><li>Deleted data cannot be restored.</li></ul>
+<div class="foot">
+<p><a href="index.html">← 목록</a></p>
+<p>문의: <a href="mailto:awel.support@gmail.com">awel.support@gmail.com</a></p>
+</div>
+</main>
+</body>
+</html>
